@@ -1,0 +1,154 @@
+{
+ "ml1m": {
+  "MF": {
+   "reg": 0.03
+  },
+  "NeuMFR": {
+   "reg": 0.001,
+   "lr": 0.001
+  },
+  "FOCF": {
+   "reg": 0.03,
+   "fair_w": 5
+  },
+  "ADV": {
+   "reg": 0.03,
+   "fair_w": 0.5
+  },
+  "BPRMF": {
+   "reg": 0.001
+  },
+  "LightGCN": {
+   "reg": 0.0001
+  },
+  "NeuMF": {
+   "reg": 1e-05
+  },
+  "SASRec": {
+   "reg": 0.0
+  },
+  "LightGCN-PopCorr": {
+   "reg": 0.0001,
+   "pop_w": 0.001
+  },
+  "LightGCN-xQuAD": {
+   "reg": 0.0001,
+   "rerank": 0.3,
+   "base": "LightGCN"
+  }
+ },
+ "douban": {
+  "MF": {
+   "reg": 0.1
+  },
+  "NeuMFR": {
+   "reg": 0.001,
+   "lr": 0.001
+  },
+  "FOCF": {
+   "reg": 0.1,
+   "fair_w": 5
+  },
+  "ADV": {
+   "reg": 0.1,
+   "fair_w": 0.1
+  },
+  "BPRMF": {
+   "reg": 0.001
+  },
+  "LightGCN": {
+   "reg": 0.0001
+  },
+  "NeuMF": {
+   "reg": 1e-05
+  },
+  "SASRec": {
+   "reg": 0.0
+  },
+  "LightGCN-PopCorr": {
+   "reg": 0.0001,
+   "pop_w": 0.001
+  },
+  "LightGCN-xQuAD": {
+   "reg": 0.0001,
+   "rerank": 0.5,
+   "base": "LightGCN"
+  }
+ },
+ "yelp": {
+  "MF": {
+   "reg": 0.3
+  },
+  "NeuMFR": {
+   "reg": 1e-05,
+   "lr": 0.001
+  },
+  "FOCF": {
+   "reg": 0.3,
+   "fair_w": 10
+  },
+  "ADV": {
+   "reg": 0.3,
+   "fair_w": 0.5
+  },
+  "BPRMF": {
+   "reg": 0.001
+  },
+  "LightGCN": {
+   "reg": 0.0001
+  },
+  "NeuMF": {
+   "reg": 1e-05
+  },
+  "SASRec": {
+   "reg": 0.0
+  },
+  "LightGCN-PopCorr": {
+   "reg": 0.0001,
+   "pop_w": 0.01
+  },
+  "LightGCN-xQuAD": {
+   "reg": 0.0001,
+   "rerank": 0.5,
+   "base": "LightGCN"
+  }
+ },
+ "amazon": {
+  "MF": {
+   "reg": 0.3
+  },
+  "NeuMFR": {
+   "reg": 0.001,
+   "lr": 0.001
+  },
+  "FOCF": {
+   "reg": 0.3,
+   "fair_w": 10
+  },
+  "ADV": {
+   "reg": 0.3,
+   "fair_w": 0.1
+  },
+  "BPRMF": {
+   "reg": 0.001
+  },
+  "LightGCN": {
+   "reg": 0.0001
+  },
+  "NeuMF": {
+   "reg": 1e-05
+  },
+  "SASRec": {
+   "reg": 0.0
+  },
+  "LightGCN-PopCorr": {
+   "reg": 0.0001,
+   "pop_w": 0.01
+  },
+  "LightGCN-xQuAD": {
+   "reg": 0.0001,
+   "rerank": 0.5,
+   "base": "LightGCN"
+  }
+ }
+}

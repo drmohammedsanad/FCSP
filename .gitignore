@@ -1,0 +1,7 @@
+data/
+results/
+analysis/out/
+paper/
+logs/
+__pycache__/
+*.pyc
