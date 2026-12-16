@@ -1,6 +1,6 @@
 # Fairness conclusions under split protocol and random seed
 
-Code for the paper "Fairness conclusions under split protocol and random seed" (under review).
+Code for the paper "Sensitivity of fairness conclusions in recommender system evaluation to the split protocol and random seed" (under review).
 
 The scripts train eight recommenders and fairness interventions on four datasets under a random and a temporal split protocol with ten seeds each, and test whether the fairness verdicts agree across protocols and how many seeds a verdict needs.
 
